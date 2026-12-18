@@ -725,7 +725,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BulletObjectPool
   maxPoolSize: 100
   stackDefaultCapacity: 100
-  bullet: {fileID: 8590324670659901183, guid: c86c51df5eae6ec4bad8cf258164d731, type: 3}
+  bulletPreFab: {fileID: 8590324670659901183, guid: c86c51df5eae6ec4bad8cf258164d731, type: 3}
 --- !u!1 &1012508906
 GameObject:
   m_ObjectHideFlags: 0

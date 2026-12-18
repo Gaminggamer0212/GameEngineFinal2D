@@ -1,5 +1,8 @@
 # GameEngineFinal2D
 
+Move with A and D, shoot with left mouse button.
+
+GameManager is the singleton where it controls the HUD.
 
 Bullets uses object poolling, with a pool size of 100.
 
