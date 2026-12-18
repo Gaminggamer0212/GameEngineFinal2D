@@ -41,6 +41,6 @@ public class Bullet : MonoBehaviour
     private void ReturnToPool()
     {
         timer = 0f;
-        Pool.Release(this);
+        //Pool.Release(this);
     }
 }

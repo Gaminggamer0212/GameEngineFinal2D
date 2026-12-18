@@ -6,7 +6,7 @@ public class BulletObjectPool : MonoBehaviour
     public int maxPoolSize = 100;
     public int stackDefaultCapacity = 100;
     
-    [SerializeField] private GameObject bullet;
+    [SerializeField] private GameObject bulletPreFab;
 
     public IObjectPool<GameObject> Pool 
     {
@@ -37,6 +37,8 @@ public class BulletObjectPool : MonoBehaviour
             
         go.name = "Drone";
         drone.Pool = Pool;*/
+
+        var bullet = Instantiate(bulletPreFab);
         
         return bullet;
     }
@@ -59,7 +61,7 @@ public class BulletObjectPool : MonoBehaviour
     public void Spawn(Vector2 position) 
     {
         var bullet = Pool.Get();
-                
+        
         bullet.transform.position = position;
 
     }
