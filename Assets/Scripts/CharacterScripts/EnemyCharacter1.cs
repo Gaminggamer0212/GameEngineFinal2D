@@ -23,6 +23,6 @@ public class EnemyCharacter : BaseCharacter
     {
         base.Death();
         
-        
+        this.gameObject.SetActive(false);
     }
 }

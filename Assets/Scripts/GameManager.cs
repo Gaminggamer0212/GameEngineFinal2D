@@ -24,6 +24,7 @@ public class GameManager :  Singleton<GameManager>
     public void RemoveEnemiesFromList(GameObject enemy)
     {
         enemies.Remove(enemy);
+        AddScore(10);
         OnEnemyKilled?.Invoke(currentScore);
     }
 }
