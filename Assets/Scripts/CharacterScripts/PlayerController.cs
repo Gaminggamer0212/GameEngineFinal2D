@@ -39,6 +39,7 @@ public class PlayerController : MonoBehaviour
 
         if (playerShoot.triggered)
         {
+            //Debug.Log("Shoot Pressed");
             baseCharacter.Shoot();
         }
     }
