@@ -1,6 +1,7 @@
 # GameEngineFinal2D
 
 
+Bullets uses object poolling, with a pool size of 100.
 
 In ScoreHUD, I have used Observer to send score data to the HUD text whenever an enemy dies. The game manager will invoke the event when an enemy is removed from the enemy list.
 

@@ -34,11 +34,10 @@ public class Drone : MonoBehaviour
         TakeDamage(maxHealth);
     }
         
-    private void ReturnToPool() {
-
+    private void ReturnToPool() 
+    {
         //Destroy(this.gameObject);
         Pool.Release(this);
-
     }
         
     private void ResetDrone() {

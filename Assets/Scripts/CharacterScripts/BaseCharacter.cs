@@ -7,12 +7,15 @@ public abstract class BaseCharacter : MonoBehaviour
     protected bool isInvincible = false;
     protected bool isDead = false;
     
-    [SerializeField]private GameObject bulletPrefab;
+    //[SerializeField]private GameObject bulletPrefab;
     [SerializeField]private Transform bulletSpawnPoint;
+    private BulletObjectPool _pool;
 
     protected virtual void Start()
     {
         currentHealth = maxHealth;
+        
+        _pool = GameObject.FindGameObjectWithTag("ObjectPool").GetComponent<BulletObjectPool>();
     }
     
     public virtual void TakeDamage(int damage)
@@ -35,5 +38,7 @@ public abstract class BaseCharacter : MonoBehaviour
     public virtual void Shoot()
     {
         Debug.Log("Shoot");
+        
+        _pool.Spawn(bulletSpawnPoint.position);
     }
 }

@@ -2,15 +2,15 @@ using UnityEngine;
 
 public class ClientObjectPool : MonoBehaviour
 {
-    private DroneObjectPool _pool;
+    private BulletObjectPool _pool;
         
     void Start()
     {
-        _pool = gameObject.AddComponent<DroneObjectPool>();
+        _pool = gameObject.GetComponent<BulletObjectPool>();
     }
 
-    void Update()
-    {
-            _pool.Spawn();
+    public void SpawnBullet(Vector2 position)
+    { 
+        _pool.Spawn(position);
     }
 }
