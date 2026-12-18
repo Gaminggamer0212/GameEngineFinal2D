@@ -1,11 +1,22 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class GeneralEnemySpawner : EnemySpawner
 {
-    public GameObject EnemyPrefab;
-    public override EnemyCharacter SpawnEnemy()
+    public GameObject enemyPrefab;
+    public List<GameObject> spawnPoints = new List<GameObject>();
+
+    void Start()
     {
-        GameObject enemyGO = Instantiate(EnemyPrefab, transform.position, Quaternion.identity);
+        foreach (var point in spawnPoints)
+        {
+            SpawnEnemy(point.transform);
+        }
+    }
+    
+    public override EnemyCharacter SpawnEnemy(Transform spawnPoint)
+    {
+        GameObject enemyGO = Instantiate(enemyPrefab, spawnPoint.position, Quaternion.identity);
         return enemyGO.GetComponent<EnemyCharacter>();
     }
 }
